@@ -1,0 +1,4 @@
+#archivo de ejemplo - por favor reemplaza con tu key de exchangerate
+base.url=http:https://v6.exchangerate-api.com/v6/
+api.token=REEMPLAZAR_CON_TOKEN
+timeout=5000

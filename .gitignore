@@ -1,0 +1,22 @@
+# Archivos de configuración del IDE
+.idea/
+*.iml
+
+# Configuraciones de ejecución de IntelliJ (opcional)
+.idea/runConfigurations/
+
+# Archivos de compilación
+out/
+bin/
+*.class
+
+# Archivos de configuración sensibles
+config.properties
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Otros
+*.tmp
